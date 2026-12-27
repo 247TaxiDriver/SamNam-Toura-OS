@@ -1,0 +1,26 @@
+owner=Sami Slman Toura
+github=247TaxiDriver
+host=QOSami-TouraCore
+date=2026-12-27T18:17:57+02:00
+machine_id_sha256=11d0599bee70e195e4acbc7b5b017d736b335417ac19b52de25f0497811eea33
+cpu=Intel(R) Core(TM) i3-8130U CPU @ 2.20GHz
+256 SHA256:+pgm2+AQXc9XepK4xh/6DdFu7RA4d4/NRDWmCsJHY9Q root@QOSamiNavOS (ECDSA)
+256 SHA256:iqgjko7TzorJzYHwZzqV42z3Pg8X8nqtH57p9vCmz5Q root@QOSamiNavOS (ED25519)
+3072 SHA256:5A5pl2ae9JZwTK/s3e6+4isFm7/4mZWc1p+XPZ+xDfU root@QOSamiNavOS (RSA)
+uid           [ultimate] Toura Sami (SIGNED_BY_TS Sovereign Master Key [1.3.3.7]) <tourasami@gmail.com>
+sub   rsa4096 2026-11-07 [SEA]
+--
+uid           [ unknown] Toura Sami <tourasami@qosami.local>
+
+NAME    SIZE MODEL        SERIAL
+loop0   802M              
+loop1 617.6M              
+sda   722.9M Virtual Disk 60022480868249a0407bd58c47bd59e3
+sdb    97.4M Virtual Disk 6002248079c3267ebefc2a591f5510fa
+sdc       4G Virtual Disk 60022480280ff443bc96e5a776b0c5c2
+sdd       1T Virtual Disk 6002248022beb1556490a06e5301574e
+sde       1T Virtual Disk 600224801cd2d554628aad41b3b24973
+sdf       1T Virtual Disk 60022480855d03e7f52eb26e6f44fa46
+sdg       1T Virtual Disk 60022480e2e394e9b9c7ea8763ff2320
+sdh     140M Virtual Disk 600224804bff3693a92bcda721d5f54e
+sdi       1T Virtual Disk 60022480fe4989cb1fe6492f54662b8b
