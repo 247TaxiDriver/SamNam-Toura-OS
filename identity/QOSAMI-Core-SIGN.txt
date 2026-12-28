@@ -1,0 +1,4 @@
+QLANG::QOSAMI-Core|OWNER=SamiSlmanToura|SIGN_PQ=ML-DSA
+e899a3e4efee5940203a6947cdad86f20b115d0a062e66e784c7eba1b259ebebc8e26932a1444bb2a7715bcf5e5a5cdfd408529924311d17d994da721b2ea45b  scripts/QOSAMI-Core-Brand.ps1
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+2026-12-28T04:55:24+02:00
