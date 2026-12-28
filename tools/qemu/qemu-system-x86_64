@@ -1,0 +1,3 @@
+#!/bin/bash
+export LD_LIBRARY_PATH=$HOME/QOSAMI-DEV/tools/qemu/root/usr/lib/x86_64-linux-gnu:$HOME/QOSAMI-DEV/tools/qemu/root/lib/x86_64-linux-gnu
+exec $HOME/QOSAMI-DEV/tools/qemu/root/usr/bin/qemu-system-x86_64 -L $HOME/QOSAMI-DEV/tools/qemu/root/usr/share/qemu -L $HOME/QOSAMI-DEV/tools/qemu/root/usr/share/seabios "$@"

@@ -1,0 +1,10 @@
+QOSAMI-TOURACORE CRYPTOGRAPHIC OWNERSHIP SEAL
+Architect   : Sami Slman Toura (Lead Architect) <tourasami@gmail.com>
+Organization: QOSAMI_CORE | Handle: TOURASAMI_247TAXIDRIVER
+Repository  : /home/tourasami/QOSAMI-DEV
+Origin      : https://github.com/247TaxiDriver/SamNam-Toura-OS.git
+Branch/HEAD : genesis @ f6ba414c941384e7a8bcec3ceb7df3cf7491e07f
+TrackedFiles: 73
+Timestamp   : 2026-12-28T03:14:34+00:00
+Primary GPG : 58EE938073BBC7C0713ECEE506356D4949209FFD
+SecondaryGPG: 43D76B4FDB7A79B6D91572AB5DC07BF368447F34

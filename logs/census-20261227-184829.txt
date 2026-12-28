@@ -1,0 +1,37 @@
+=== QOSAMI-TOURA CENSUS 2026-12-27T18:48:29+02:00 owner=Sami Slman Toura ===
+user=247TaxiDriver followers=14 following=51 public_repos=259 private_repos=0 created=2021-07-27T21:27:10Z
+--- organizations ---
+org_count=0
+--- repositories (all, incl. private+forks) ---
+lang - 287
+lang Python 8
+lang TypeScript 3
+lang Rust 3
+lang Shell 2
+lang PowerShell 2
+lang Go 2
+lang C 2
+lang Objective-C 1
+lang JavaScript 1
+lang HTML 1
+lang Astro 1
+repos=313 private=54 forks=257 originals=56 stars=8 forks_of_mine=0 watchers=8 size_kb=69298154 open_issues=0
+--- biggest repositories ---
+247TaxiDriver/repo-info	false	true	-	0	0	0	24223080	0
+247TaxiDriver/-qoslinux	false	true	-	0	0	0	6717556	0
+247TaxiDriver/QOSAMI-TONpackages	false	true	-	0	0	0	6555385	0
+247TaxiDriver/advisory-database	true	false	-	0	0	0	3449335	0
+247TaxiDriver/QOSAMILocalTon	false	true	-	0	0	0	2347822	0
+247TaxiDriver/kali-nethunter	false	true	-	0	0	0	2220013	0
+247TaxiDriver/MeshCentral	false	true	-	0	0	0	1653602	0
+247TaxiDriver/node	false	true	-	0	0	0	1492981	0
+247TaxiDriver/WalletWasabi	false	true	-	0	0	0	1169207	0
+247TaxiDriver/virtualbox	true	false	C	0	0	0	1156627	0
+247TaxiDriver/QOS-React	false	true	-	0	0	0	1073582	0
+247TaxiDriver/goose	false	true	-	0	0	0	930774	0
+247TaxiDriver/UniGetUI	false	true	-	0	0	0	905367	0
+247TaxiDriver/docs	false	true	-	0	0	0	735121	0
+247TaxiDriver/QOSamiQemu	false	true	-	0	0	0	704373	0
+--- release downloads (originals only) ---
+total_release_downloads=0
+=== END sha256 follows ===

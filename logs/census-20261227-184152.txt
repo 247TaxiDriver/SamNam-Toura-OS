@@ -1,0 +1,9 @@
+=== QOSAMI-TOURA CENSUS 2026-12-27T18:41:53+02:00 owner=Sami Slman Toura ===
+--- organizations ---
+org_count=0
+--- repositories (all, incl. private+forks) ---
+repos=0 private=0 forks=0 originals=0 stars=0 forks_of_mine=0 watchers=0 size_kb=0 open_issues=0
+--- biggest repositories ---
+--- release downloads (originals only) ---
+total_release_downloads=0
+=== END sha256 follows ===

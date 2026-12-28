@@ -1,0 +1,25 @@
+{
+  "owner": "Sami Slman Toura",
+  "addresses": [
+    {
+      "chain": "ETH",
+      "address": "0x0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e",
+      "source": "/home/tourasami/QOSAMI-DEV/repos/SeekMyMined/ONETOUCH.py"
+    },
+    {
+      "chain": "ETH",
+      "address": "0x7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b",
+      "source": "/home/tourasami/QOSAMI-DEV/repos/SeekMyMined/ONETOUCH.py"
+    },
+    {
+      "chain": "ETH",
+      "address": "0x8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c",
+      "source": "/home/tourasami/QOSAMI-DEV/repos/SeekMyMined/ONETOUCH.py"
+    },
+    {
+      "chain": "ETH",
+      "address": "0x9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d",
+      "source": "/home/tourasami/QOSAMI-DEV/repos/SeekMyMined/ONETOUCH.py"
+    }
+  ]
+}
