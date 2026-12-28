@@ -1,0 +1,8 @@
+QLANG::OWNER=SamiSlmanToura|SYS=QOSAMI-TOURA|AGENT=SamNamTouraOS|OWNERSHIP=100%
+Owner: Sami Slman Toura (טורה סמי)
+GitHub: 247TaxiDriver
+Email: samitouri@msn.com / tourasami@gmail.com
+Brainpool-P256: 0CA7D63D13CED26C0F69624AD56961556B672449
+PQ: ML-DSA FIPS204
+Names<=17: QOSAMI-Core QOSAMI-QuantGate QOSAMI-Browser QOSAMI-Wallet QOSAMI-Vault QOSAMI-Chain QOSAMI-Mesh QOSAMI-Mine QOSAMI-Sync QOSAMI-Gate QOSAMI-Ledger QOSAMI-Agent
+Stamped: 2026-12-28T03:02:57Z
